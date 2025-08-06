@@ -1,0 +1,32 @@
+//C program to count even and odd elements in array
+
+#include <stdio.h>
+
+int main()
+{
+    int x; 
+    int c=0;
+    int f=0;
+    
+    //Array ko type kiya
+    int num[5]={1,2,3,4,5}; //Example here for reference 
+    
+    //Loop ko start kar rhe hain
+     for(x=0; x<=4; x++){
+         if (num[x]%2==0){
+             c=c+1;
+         }
+         if (num[x]%2!=0){
+             f=f+1;
+         }
+     }
+     
+     //The final output
+     printf("The total even inputs are: ");
+     printf("%d",c);
+     printf("\n");
+     printf("The total odd inputs are: ");
+     printf("%d",f);
+
+    return 0;
+}
